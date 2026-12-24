@@ -111,3 +111,4 @@ samples, for a reason that holds across the market's regimes, is the kind that c
 ![reward badge](https://make.fun/badge/desk-sharpe-climb-20261217/likunliu48-dotcom/sharpe-climb/reward.svg)
 
 Bounty: https://make.fun/bounty/desk-sharpe-climb-20261217
+[Enter this bounty on make.fun](https://make.fun/bounty/desk-sharpe-climb-20261217)
